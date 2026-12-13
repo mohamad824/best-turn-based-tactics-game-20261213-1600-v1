@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberline Tactics — Lantern Wardens of the Flooded Causeway</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage">
+  <header id="masthead">
+    <div id="title-block">
+      <div id="game-title">EMBERLINE <span>TACTICS</span></div>
+      <div id="subtitle">Lantern-wardens hold the flooded causeway at dusk</div>
+    </div>
+    <div id="turn-order-wrap">
+      <div id="turn-order-label">TURN ORDER</div>
+      <div id="turn-order"></div>
+    </div>
+    <div id="objective-panel"></div>
+  </header>
+  <main id="battle-row">
+    <section id="board-wrap">
+      <canvas id="board" width="920" height="612"></canvas>
+      <div id="phase-banner" class="hidden"></div>
+      <div id="hint-line"></div>
+    </section>
+    <aside id="side-panel">
+      <div id="forecast-panel"></div>
+      <div id="unit-card"></div>
+      <div id="ability-bar"></div>
+      <div id="legend-panel"></div>
+      <div id="battle-log"></div>
+    </aside>
+  </main>
+  <footer id="controls-bar">
+    <button id="btn-undo" type="button">↩ Undo move</button>
+    <button id="btn-wait" type="button">Wait</button>
+    <button id="btn-end-turn" type="button">End turn ⏎</button>
+    <button id="btn-sound" type="button">Sound: on</button>
+    <span id="keys-help">Click select · WASD cursor · Enter confirm · Esc cancel · Tab next hero · 1–4 abilities · Space end turn</span>
+  </footer>
+  <div id="overlay" class="hidden"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
